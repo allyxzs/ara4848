@@ -1,0 +1,33 @@
+{
+ "n": 4848,
+ "name": "Thrift & Vintage Hunting Guide",
+ "function": "Interactive thrift & vintage hunting guide with educational guidance, myths and truths and FAQs",
+ "palette": "#56cfe1",
+ "layout": "atelier",
+ "port": 48480,
+ "defaults": [
+  30.0,
+  7.5,
+  1.0,
+  10.0
+ ],
+ "result": [
+  22.5,
+  2.25,
+  17.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (thrift finds)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"50\" cy=\"50\" r=\"26\" fill=\"none\" stroke=\"#56cfe1\" stroke-width=\"6\"/><path d=\"M68 68 L94 94\" stroke=\"#56cfe1\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M38 50 h24 M50 38 v24\" stroke=\"#56cfe1\" stroke-width=\"4\"/></svg>"
+}
